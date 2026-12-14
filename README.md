@@ -62,7 +62,7 @@ How can a fitness studio set smarter prices for its classes, based on demand, ti
 ## Recommendation
 Try small price changes on a few high-demand classes first (HXP, BRP and evening classes) and measure the result. For quiet classes (NBL, afternoons and midday), try offers and promotion before discounts.
 
-##Presentation
+## Presentation
 [Presentation with Business Recommendations (PDF)](Presentation%20with%20Business%20Recommendations_Menaka.pdf)
 
 ## Tools
